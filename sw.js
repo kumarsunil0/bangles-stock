@@ -1,4 +1,4 @@
-const CACHE_NAME = "bangles-stock-7f1f289621";
+const CACHE_NAME = "bangles-stock-9d52b1d095";
 
 const PRECACHE_ASSETS = [
   "./",
@@ -17,7 +17,16 @@ self.addEventListener("install", (event) => {
   event.waitUntil(
     caches
       .open(CACHE_NAME)
-      .then((cache) => cache.addAll(PRECACHE_ASSETS))
+      .then((cache) =>
+        Promise.all(
+          PRECACHE_ASSETS.map((url) =>
+            fetch(new Request(url, { cache: "reload" })).then((res) => {
+              if (!res.ok) throw new Error(`Failed to precache ${url}: ${res.status}`);
+              return cache.put(url, res);
+            })
+          )
+        )
+      )
       .then(() => self.skipWaiting())
   );
 });

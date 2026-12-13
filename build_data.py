@@ -724,7 +724,7 @@ def build_stock_data(rtf_path: Path = RTF_PATH) -> dict:
 def write_outputs(data: dict) -> str:
     """Write data.js and bump CACHE_VERSION in sw.js if present."""
     payload = json.dumps(data, ensure_ascii=False, indent=2)
-    hasher = hashlib.sha256(payload.encode("utf-8"))
+    hasher = hashlib.sha256(b"sw-v2:" + payload.encode("utf-8"))
     for asset_name in ("index.html", "styles.css", "app.js"):
         asset_path = ROOT / asset_name
         if asset_path.exists():
