@@ -653,6 +653,28 @@ body {
   text-align: center;
 }
 
+.back-to-top {
+  position: fixed;
+  right: 16px;
+  bottom: max(18px, calc(12px + env(safe-area-inset-bottom)));
+  z-index: 30;
+  border: 1px solid #111827;
+  background: #111827;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 13px;
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(17, 24, 39, 0.18);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.back-to-top[hidden] {
+  display: none;
+}
+
 @media (max-width: 420px) {
   .stock-table {
     font-size: 13px;

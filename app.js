@@ -41,7 +41,8 @@
     resultBar: document.getElementById("resultBar"),
     content: document.getElementById("content"),
     updateBanner: document.getElementById("updateBanner"),
-    reloadBtn: document.getElementById("reloadBtn")
+    reloadBtn: document.getElementById("reloadBtn"),
+    backToTopBtn: document.getElementById("backToTopBtn")
   };
 
   function el(tag, className, text) {
@@ -685,6 +686,17 @@
     els.reloadBtn.addEventListener("click", () => {
       window.location.reload();
     });
+
+    if (els.backToTopBtn) {
+      const updateBackToTop = () => {
+        els.backToTopBtn.hidden = window.scrollY < 220;
+      };
+      window.addEventListener("scroll", updateBackToTop, { passive: true });
+      els.backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+      updateBackToTop();
+    }
 
     window.addEventListener("online", () => updateOfflineBadge(Boolean(navigator.serviceWorker && navigator.serviceWorker.controller)));
     window.addEventListener("offline", () => updateOfflineBadge(true));
