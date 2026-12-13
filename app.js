@@ -26,7 +26,9 @@
     query: "",
     sizeFilter: "all", // "all" | "s24" | "s26" | "s28"
     browseView: "articles", // "articles" | "colours"
-    collapsedIds: new Set()
+    expandedArticles: new Set(),
+    expandedColours: new Set(),
+    expandAllArticles: false
   };
 
   const els = {
@@ -127,34 +129,7 @@
     return el("td", cls, value);
   }
 
-  function makeArticleCard(article, rows, options) {
-    const opts = options || {};
-    const card = el("article", "card");
-    card.id = "art-" + article.id;
-
-    const isCollapsed = opts.collapsible && state.collapsedIds.has(article.id);
-    if (isCollapsed) card.classList.add("collapsed");
-
-    const header = el("div", opts.collapsible ? "card-header collapsible" : "card-header");
-    const titleWrap = el("div", "card-title-wrap");
-    titleWrap.appendChild(el("h2", "card-title", article.name));
-
-    const meta = el("div", "card-meta");
-    const rowSum = rows.reduce((acc, r) => acc + r.total, 0);
-    meta.appendChild(el("span", "total-badge", `${rowSum} box${rowSum === 1 ? "" : "es"}`));
-    if (opts.collapsible) {
-      meta.appendChild(el("span", "chevron", "▼"));
-      header.addEventListener("click", () => {
-        if (state.collapsedIds.has(article.id)) state.collapsedIds.delete(article.id);
-        else state.collapsedIds.add(article.id);
-        card.classList.toggle("collapsed");
-      });
-    }
-
-    header.appendChild(titleWrap);
-    header.appendChild(meta);
-    card.appendChild(header);
-
+  function buildArticleTable(rows) {
     const table = el("table", "stock-table");
     table.appendChild(makeTableHeader());
 
@@ -199,30 +174,67 @@
       table.appendChild(tfoot);
     }
 
-    card.appendChild(table);
-    return card;
+    return table;
   }
 
-  function makeColourGroupCard(colour, entries) {
+  function makeArticleCard(article, rows, options) {
+    const opts = options || {};
     const card = el("article", "card");
-    const header = el("div", "card-header");
-    const titleWrap = el("div", "card-title-wrap");
-    titleWrap.appendChild(makeSwatch(colour.swatch));
-    titleWrap.appendChild(el("h2", "card-title", colour.display));
+    card.id = "art-" + article.id;
 
-    const sumTotal = entries.reduce((acc, e) => acc + e.row.total, 0);
+    const isExpanded = !opts.collapsible || state.expandAllArticles || state.expandedArticles.has(article.id);
+    if (!isExpanded) card.classList.add("collapsed");
+
+    const header = el("div", opts.collapsible ? "card-header collapsible" : "card-header");
+    const titleWrap = el("div", "card-title-wrap");
+    titleWrap.appendChild(el("h2", "card-title", article.name));
+
+    let s24 = 0,
+      s26 = 0,
+      s28 = 0,
+      rowSum = 0;
+    for (const r of rows) {
+      s24 += r.s24;
+      s26 += r.s26;
+      s28 += r.s28;
+      rowSum += r.total;
+    }
+
     const meta = el("div", "card-meta");
-    meta.appendChild(
-      el(
-        "span",
-        "total-badge",
-        `${entries.length} article${entries.length === 1 ? "" : "s"} · ${sumTotal} box${sumTotal === 1 ? "" : "es"}`
-      )
-    );
+    if (opts.collapsible) {
+      meta.appendChild(el("span", "size-mini", `${s24}·${s26}·${s28}`));
+    }
+    meta.appendChild(el("span", "total-badge", `${rowSum} box${rowSum === 1 ? "" : "es"}`));
+
+    let tableEl = null;
+    if (isExpanded) {
+      tableEl = buildArticleTable(rows);
+    }
+
+    if (opts.collapsible) {
+      meta.appendChild(el("span", "chevron", "▼"));
+      header.addEventListener("click", () => {
+        const nowCollapsed = card.classList.toggle("collapsed");
+        if (nowCollapsed) {
+          state.expandedArticles.delete(article.id);
+        } else {
+          state.expandedArticles.add(article.id);
+          if (!tableEl) {
+            tableEl = buildArticleTable(rows);
+            card.appendChild(tableEl);
+          }
+        }
+      });
+    }
+
     header.appendChild(titleWrap);
     header.appendChild(meta);
     card.appendChild(header);
+    if (tableEl) card.appendChild(tableEl);
+    return card;
+  }
 
+  function buildColourTable(entries) {
     const table = el("table", "stock-table");
     const thead = document.createElement("thead");
     const htr = document.createElement("tr");
@@ -272,20 +284,62 @@
       table.appendChild(tfoot);
     }
 
-    card.appendChild(table);
+    return table;
+  }
+
+  function makeColourGroupCard(colour, entries) {
+    const card = el("article", "card");
+    const isExpanded = state.expandedColours.has(colour.id);
+    if (!isExpanded) card.classList.add("collapsed");
+
+    const header = el("div", "card-header collapsible");
+    const titleWrap = el("div", "card-title-wrap");
+    titleWrap.appendChild(makeSwatch(colour.swatch));
+    titleWrap.appendChild(el("h2", "card-title", colour.display));
+
+    const sumTotal = entries.reduce((acc, e) => acc + e.row.total, 0);
+    const meta = el("div", "card-meta");
+    meta.appendChild(
+      el(
+        "span",
+        "total-badge",
+        `${entries.length} · ${sumTotal} box${sumTotal === 1 ? "" : "es"}`
+      )
+    );
+    meta.appendChild(el("span", "chevron", "▼"));
+
+    let tableEl = isExpanded ? buildColourTable(entries) : null;
+    header.addEventListener("click", () => {
+      const nowCollapsed = card.classList.toggle("collapsed");
+      if (nowCollapsed) {
+        state.expandedColours.delete(colour.id);
+      } else {
+        state.expandedColours.add(colour.id);
+        if (!tableEl) {
+          tableEl = buildColourTable(entries);
+          card.appendChild(tableEl);
+        }
+      }
+    });
+
+    header.appendChild(titleWrap);
+    header.appendChild(meta);
+    card.appendChild(header);
+    if (tableEl) card.appendChild(tableEl);
     return card;
   }
 
-  function renderResultBar(textLeft, counts) {
+  function renderResultBar(textLeft, counts, actionBtn) {
     els.resultBar.innerHTML = "";
-    const left = el("span", "");
-    left.textContent = textLeft;
-    els.resultBar.appendChild(left);
+    els.resultBar.appendChild(el("span", "", textLeft));
 
     if (counts) {
-      const right = el("span", "");
-      right.textContent = `2.4: ${counts.s24}  |  2.6: ${counts.s26}  |  2.8: ${counts.s28}  |  Total: ${counts.total}`;
-      els.resultBar.appendChild(right);
+      els.resultBar.appendChild(
+        el("span", "", `2.4: ${counts.s24} | 2.6: ${counts.s26} | 2.8: ${counts.s28} | Total: ${counts.total}`)
+      );
+    }
+    if (actionBtn) {
+      els.resultBar.appendChild(actionBtn);
     }
     els.resultBar.hidden = false;
   }
@@ -438,36 +492,19 @@
         }
       }
 
-      if (state.sizeFilter !== "all") {
-        renderResultBar(`${visibleArticles.length} articles in stock`, {
-          s24: t24,
-          s26: t26,
-          s28: t28,
-          total: tt
-        });
-      } else {
-        els.resultBar.hidden = true;
-      }
+      const toggleBtn = el("button", "expand-btn", state.expandAllArticles ? "Collapse all" : "Expand all");
+      toggleBtn.type = "button";
+      toggleBtn.addEventListener("click", () => {
+        state.expandAllArticles = !state.expandAllArticles;
+        if (!state.expandAllArticles) state.expandedArticles.clear();
+        renderBrowse();
+      });
 
-      if (visibleArticles.length > 1) {
-        const jumpBar = el("div", "article-jump-bar");
-        for (const { article } of visibleArticles) {
-          const btn = el("button", "jump-pill", article.name);
-          btn.type = "button";
-          btn.addEventListener("click", () => {
-            const target = document.getElementById("art-" + article.id);
-            if (target) {
-              state.collapsedIds.delete(article.id);
-              target.classList.remove("collapsed");
-              const topOffset = document.querySelector(".topbar").offsetHeight + 8;
-              const y = target.getBoundingClientRect().top + window.scrollY - topOffset;
-              window.scrollTo({ top: y, behavior: "smooth" });
-            }
-          });
-          jumpBar.appendChild(btn);
-        }
-        frag.appendChild(jumpBar);
-      }
+      renderResultBar(
+        `${visibleArticles.length} articles`,
+        { s24: t24, s26: t26, s28: t28, total: tt },
+        toggleBtn
+      );
 
       for (const { article, rows } of visibleArticles) {
         frag.appendChild(makeArticleCard(article, rows, { collapsible: true }));
@@ -514,12 +551,12 @@
     els.content.appendChild(frag);
   }
 
-  function renderQuickChips() {
-    els.quickChips.innerHTML = "";
-    const activeQ = normalizeText(state.query);
+  function initQuickChips() {
+    const frag = document.createDocumentFragment();
     for (const chip of QUICK_CHIPS) {
-      const btn = el("button", "chip" + (activeQ === chip.query ? " active" : ""));
+      const btn = el("button", "chip");
       btn.type = "button";
+      btn.dataset.query = chip.query;
       btn.appendChild(makeSwatch(chip.swatch));
       btn.appendChild(el("span", "", chip.label));
       btn.addEventListener("click", () => {
@@ -532,8 +569,17 @@
         }
         syncUI();
       });
-      els.quickChips.appendChild(btn);
+      frag.appendChild(btn);
     }
+    els.quickChips.innerHTML = "";
+    els.quickChips.appendChild(frag);
+  }
+
+  function updateQuickChipsActive() {
+    const activeQ = normalizeText(state.query);
+    els.quickChips.querySelectorAll(".chip").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.query === activeQ);
+    });
   }
 
   function syncUI() {
@@ -550,7 +596,7 @@
       btn.setAttribute("aria-selected", active ? "true" : "false");
     });
 
-    renderQuickChips();
+    updateQuickChipsActive();
 
     if (hasQuery) renderSearch();
     else renderBrowse();
@@ -643,6 +689,7 @@
     window.addEventListener("online", () => updateOfflineBadge(Boolean(navigator.serviceWorker && navigator.serviceWorker.controller)));
     window.addEventListener("offline", () => updateOfflineBadge(true));
 
+    initQuickChips();
     syncUI();
     initServiceWorker();
   }

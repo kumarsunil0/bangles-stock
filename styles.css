@@ -50,12 +50,10 @@ body {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: #ffffff;
   border-bottom: 1px solid var(--border);
-  padding-top: max(10px, env(safe-area-inset-top));
-  padding-bottom: 10px;
+  padding-top: max(8px, env(safe-area-inset-top));
+  padding-bottom: 8px;
 }
 
 .header-row {
@@ -63,37 +61,39 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  margin-bottom: 10px;
+  margin-bottom: 7px;
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
 }
 
 .brand h1 {
   margin: 0;
-  font-size: 19px;
+  font-size: 17px;
   font-weight: 700;
   letter-spacing: -0.02em;
+  white-space: nowrap;
 }
 
 .summary-pill {
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 500;
   color: var(--text-muted);
   background: var(--surface-alt);
   border: 1px solid var(--border);
-  padding: 2px 8px;
+  padding: 2px 7px;
   border-radius: 999px;
+  white-space: nowrap;
 }
 
 .status-badge {
   font-size: 11px;
   font-weight: 600;
-  padding: 3px 8px;
+  padding: 2px 8px;
   border-radius: 999px;
   white-space: nowrap;
   background: var(--surface-alt);
@@ -130,18 +130,17 @@ body {
 
 #searchInput {
   width: 100%;
-  height: 44px;
-  padding: 0 40px 0 38px;
+  height: 38px;
+  padding: 0 36px 0 34px;
   font-size: 16px; /* >= 16px prevents iOS Safari auto-zoom */
   font-family: inherit;
   color: var(--text);
   background: var(--surface-alt);
   border: 1px solid var(--border-strong);
-  border-radius: var(--radius);
+  border-radius: 10px;
   outline: none;
   appearance: none;
   -webkit-appearance: none;
-  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 #searchInput:focus {
@@ -185,9 +184,9 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  margin-top: 9px;
-  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 7px;
+  flex-wrap: nowrap;
 }
 
 .size-pills,
@@ -203,12 +202,12 @@ body {
   background: var(--bg);
   color: var(--text-muted);
   font-family: inherit;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
-  padding: 5px 11px;
+  padding: 4px 9px;
   border-radius: 999px;
   cursor: pointer;
-  transition: all 0.12s ease;
+  white-space: nowrap;
   -webkit-tap-highlight-color: transparent;
 }
 
@@ -226,9 +225,9 @@ body {
 .quick-chips {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
   overflow-x: auto;
-  padding-top: 9px;
+  padding-top: 7px;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
@@ -241,14 +240,14 @@ body {
   flex: 0 0 auto;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
   border: 1px solid var(--border);
   background: var(--bg);
   color: var(--text);
   font-family: inherit;
   font-size: 12px;
   font-weight: 500;
-  padding: 4px 10px;
+  padding: 3px 9px;
   border-radius: 999px;
   cursor: pointer;
   white-space: nowrap;
@@ -314,13 +313,25 @@ body {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 6px;
-  margin-bottom: 10px;
-  padding: 8px 12px;
+  margin-bottom: 8px;
+  padding: 6px 10px;
   background: var(--surface-alt);
   border: 1px solid var(--border);
-  border-radius: 10px;
-  font-size: 13px;
+  border-radius: 9px;
+  font-size: 12px;
   color: var(--text-muted);
+}
+
+.expand-btn {
+  border: 1px solid var(--border-strong);
+  background: #ffffff;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  cursor: pointer;
 }
 
 .result-bar[hidden] {
@@ -362,9 +373,11 @@ body {
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
-  margin-bottom: 12px;
+  border-radius: 10px;
+  margin-bottom: 8px;
   overflow: hidden;
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 140px;
 }
 
 .card-header {
@@ -372,7 +385,7 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  padding: 10px 12px;
+  padding: 8px 10px;
   background: #eff6ff;
   border-bottom: 1px solid #dbeafe;
 }
@@ -386,13 +399,13 @@ body {
 .card-title-wrap {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
   min-width: 0;
 }
 
 .card-title {
   margin: 0;
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 700;
   color: var(--text);
   letter-spacing: -0.01em;
@@ -405,20 +418,26 @@ body {
   flex-shrink: 0;
 }
 
+.size-mini {
+  font-size: 11px;
+  color: #475569;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
 .total-badge {
   font-size: 12px;
   font-weight: 700;
   background: #ffffff;
   color: #1e3a8a;
-  padding: 3px 8px;
+  padding: 2px 8px;
   border-radius: 999px;
   border: 1px solid #bfdbfe;
 }
 
 .chevron {
-  font-size: 12px;
+  font-size: 11px;
   color: var(--text-muted);
-  transition: transform 0.15s ease;
 }
 
 .card.collapsed .chevron {
@@ -437,12 +456,12 @@ body {
   width: 100%;
   border-collapse: collapse;
   table-layout: fixed;
-  font-size: 14px;
+  font-size: 13.5px;
 }
 
 .stock-table th,
 .stock-table td {
-  padding: 8px 6px;
+  padding: 6px 5px;
   border-bottom: 1px solid #f1f5f9;
   text-align: center;
   vertical-align: middle;
