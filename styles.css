@@ -373,8 +373,8 @@ body {
   justify-content: space-between;
   gap: 8px;
   padding: 10px 12px;
-  background: var(--bg);
-  border-bottom: 1px solid var(--border);
+  background: #eff6ff;
+  border-bottom: 1px solid #dbeafe;
 }
 
 .card-header.collapsible {
@@ -408,11 +408,11 @@ body {
 .total-badge {
   font-size: 12px;
   font-weight: 700;
-  background: var(--accent-soft);
-  color: var(--text);
+  background: #ffffff;
+  color: #1e3a8a;
   padding: 3px 8px;
   border-radius: 999px;
-  border: 1px solid var(--border);
+  border: 1px solid #bfdbfe;
 }
 
 .chevron {
