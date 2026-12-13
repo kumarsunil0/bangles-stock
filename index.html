@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bangles Stock</title>
+  <meta name="description" content="Fast offline bangles stock lookup by colour, article, and size (2.4, 2.6, 2.8).">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- iOS Offline Web App Support -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Bangles Stock">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="header-row">
+        <div class="brand">
+          <h1>Bangles Stock</h1>
+          <span id="summaryText" class="summary-pill">Loading…</span>
+        </div>
+        <span id="offlineBadge" class="status-badge" aria-live="polite">Checking offline…</span>
+      </div>
+
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
+          <path d="M20 20l-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+        <input
+          id="searchInput"
+          type="search"
+          inputmode="search"
+          enterkeyhint="search"
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+          placeholder="Search colour or article (lal, red, haldi, KGF…)"
+          aria-label="Search colour or article"
+        >
+        <button id="clearBtn" class="clear-btn" type="button" aria-label="Clear search" hidden>&times;</button>
+      </div>
+
+      <div class="controls-row">
+        <div class="size-pills" role="group" aria-label="Filter by bangle size">
+          <button type="button" class="pill active" data-size="all">All Sizes</button>
+          <button type="button" class="pill" data-size="s24">2.4</button>
+          <button type="button" class="pill" data-size="s26">2.6</button>
+          <button type="button" class="pill" data-size="s28">2.8</button>
+        </div>
+
+        <div id="viewToggle" class="view-toggle" role="tablist" aria-label="Browse view">
+          <button type="button" role="tab" class="tab active" data-view="articles" aria-selected="true">Articles</button>
+          <button type="button" role="tab" class="tab" data-view="colours" aria-selected="false">Colours</button>
+        </div>
+      </div>
+
+      <div id="quickChips" class="quick-chips" aria-label="Quick colour shortcuts"></div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div id="updateBanner" class="update-banner" hidden>
+      <span>New stock update ready.</span>
+      <button id="reloadBtn" type="button">Refresh</button>
+    </div>
+
+    <div id="resultBar" class="result-bar" hidden></div>
+    <section id="content" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer container">
+    <p class="footer-note">Works offline on iPhone: open in Safari &rarr; Share &rarr; Add to Home Screen.</p>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
