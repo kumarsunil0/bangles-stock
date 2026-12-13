@@ -69,6 +69,16 @@ class BanglesStockTests(unittest.TestCase):
         self.assertIn("Safed / White (सफेद)", colours_in_yes)
         self.assertNotIn("White (WHITE)", colours_in_yes)
 
+    def test_brij_lavender_merged_and_no_unclear_label(self) -> None:
+        brij = next(a for a in self.data["articles"] if a["name"] == "Brij")
+        brij_colours = {r["colour"]: r for r in brij["rows"]}
+        self.assertNotIn("Unclear label*", brij_colours)
+        self.assertIn("Lavender (लवेन्डर)", brij_colours)
+        lav = brij_colours["Lavender (लवेन्डर)"]
+        self.assertEqual((lav["s24"], lav["s26"], lav["s28"], lav["total"]), (2, 1, 2, 5))
+        all_colour_ids = {c["id"] for c in self.data["colours"]}
+        self.assertNotIn("unclear-label", all_colour_ids)
+
     def test_red_aliases_include_lal_and_laal(self) -> None:
         red = next(c for c in self.data["colours"] if c["id"] == "laal-red")
         for alias in ("lal", "laal", "red", "लाल"):

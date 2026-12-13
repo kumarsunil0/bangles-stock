@@ -1,9 +1,9 @@
 // Auto-generated from stock.rtf by build_data.py — do not edit manually.
-window.STOCK_VERSION = "6f63c88698";
+window.STOCK_VERSION = "a56afd1685";
 window.STOCK_DATA = {
   "totals": {
     "articles": 13,
-    "colours": 57,
+    "colours": 56,
     "s24": 209,
     "s26": 191,
     "s28": 235,
@@ -542,10 +542,10 @@ window.STOCK_DATA = {
         "पर्पल"
       ],
       "swatch": "#C4B5FD",
-      "s24": 1,
+      "s24": 2,
       "s26": 1,
       "s28": 2,
-      "total": 4
+      "total": 5
     },
     {
       "id": "lph",
@@ -1242,24 +1242,6 @@ window.STOCK_DATA = {
       "total": 6
     },
     {
-      "id": "unclear-label",
-      "display": "Unclear label*",
-      "primaryAliases": [
-        "unclear label*",
-        "unclear",
-        "unclear label",
-        "unknown"
-      ],
-      "relatedAliases": [
-        "other"
-      ],
-      "swatch": "#9CA3AF",
-      "s24": 1,
-      "s26": 0,
-      "s28": 0,
-      "total": 1
-    },
-    {
       "id": "wine",
       "display": "Wine (वाईन)",
       "primaryAliases": [
@@ -1354,10 +1336,10 @@ window.STOCK_DATA = {
           "rawNames": [
             "Lavender (लवेन्डर)"
           ],
-          "s24": 1,
+          "s24": 2,
           "s26": 1,
           "s28": 2,
-          "total": 4
+          "total": 5
         },
         {
           "colourId": "maroon",
@@ -1446,17 +1428,6 @@ window.STOCK_DATA = {
           "s26": 0,
           "s28": 1,
           "total": 3
-        },
-        {
-          "colourId": "unclear-label",
-          "colour": "Unclear label*",
-          "rawNames": [
-            "Unclear label*"
-          ],
-          "s24": 1,
-          "s26": 0,
-          "s28": 0,
-          "total": 1
         }
       ]
     },
