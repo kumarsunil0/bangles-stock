@@ -1,5 +1,5 @@
 // Auto-generated from stock.rtf by build_data.py — do not edit manually.
-window.STOCK_VERSION = "09de06f387";
+window.STOCK_VERSION = "6f63c88698";
 window.STOCK_DATA = {
   "totals": {
     "articles": 13,

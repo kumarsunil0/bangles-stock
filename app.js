@@ -367,10 +367,13 @@
     }
 
     if (relatedArticles.length > 0) {
-      frag.appendChild(el("div", "section-divider", "Related shades"));
+      const relatedSection = el("section", "related-section");
+      relatedSection.setAttribute("aria-label", "Related shades");
+      relatedSection.appendChild(el("div", "section-divider", "Related shades"));
       for (const item of relatedArticles) {
-        frag.appendChild(makeArticleCard(item.article, item.rows, { collapsible: false }));
+        relatedSection.appendChild(makeArticleCard(item.article, item.rows, { collapsible: false }));
       }
+      frag.appendChild(relatedSection);
     }
 
     if (primaryArticles.length === 0 && relatedArticles.length === 0) {

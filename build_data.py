@@ -724,7 +724,12 @@ def build_stock_data(rtf_path: Path = RTF_PATH) -> dict:
 def write_outputs(data: dict) -> str:
     """Write data.js and bump CACHE_VERSION in sw.js if present."""
     payload = json.dumps(data, ensure_ascii=False, indent=2)
-    digest = hashlib.sha256(payload.encode("utf-8")).hexdigest()[:10]
+    hasher = hashlib.sha256(payload.encode("utf-8"))
+    for asset_name in ("index.html", "styles.css", "app.js"):
+        asset_path = ROOT / asset_name
+        if asset_path.exists():
+            hasher.update(asset_path.read_bytes())
+    digest = hasher.hexdigest()[:10]
     data_js = (
         "// Auto-generated from stock.rtf by build_data.py — do not edit manually.\n"
         f'window.STOCK_VERSION = "{digest}";\n'

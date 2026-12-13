@@ -535,6 +535,61 @@ body {
   background: var(--border);
 }
 
+.related-section {
+  margin-top: 16px;
+  padding: 12px;
+  background: #fefce8;
+  border: 1px solid #fef08a;
+  border-radius: 14px;
+}
+
+.related-section .section-divider {
+  margin: 0 0 10px;
+  color: #854d0e;
+}
+
+.related-section .section-divider::after {
+  background: #fde68a;
+}
+
+.related-section .card {
+  background: #fffef5;
+  border-color: #fde68a;
+}
+
+.related-section .card:last-child {
+  margin-bottom: 0;
+}
+
+.related-section .card-header {
+  background: #fef9c3;
+  border-bottom-color: #fde68a;
+}
+
+.related-section .total-badge {
+  background: #fef08a;
+  border-color: #fde047;
+  color: #713f12;
+}
+
+.related-section .stock-table thead th {
+  background: #fefce8;
+  border-bottom-color: #fde68a;
+}
+
+.related-section .stock-table tbody tr:nth-child(even) {
+  background: #fefce8;
+}
+
+.related-section .stock-table td {
+  border-bottom-color: #fef3c7;
+}
+
+.related-section .stock-table tfoot td {
+  background: #fef9c3;
+  border-top-color: #fde68a;
+}
+
 .empty-state {
   text-align: center;
   padding: 40px 16px;

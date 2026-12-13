@@ -1,4 +1,4 @@
-const CACHE_NAME = "bangles-stock-09de06f387";
+const CACHE_NAME = "bangles-stock-6f63c88698";
 
 const PRECACHE_ASSETS = [
   "./",
