@@ -24,11 +24,11 @@ class BanglesStockTests(unittest.TestCase):
 
     def test_totals_match_rtf(self) -> None:
         totals = self.data["totals"]
-        self.assertEqual(totals["articles"], 13)
-        self.assertEqual(totals["s24"], 209)
-        self.assertEqual(totals["s26"], 191)
-        self.assertEqual(totals["s28"], 235)
-        self.assertEqual(totals["total"], 635)
+        self.assertEqual(totals["articles"], 16)
+        self.assertEqual(totals["s24"], 272)
+        self.assertEqual(totals["s26"], 239)
+        self.assertEqual(totals["s28"], 301)
+        self.assertEqual(totals["total"], 812)
 
     def test_every_article_and_row_math(self) -> None:
         sum_24 = sum_26 = sum_28 = sum_total = 0
@@ -53,7 +53,7 @@ class BanglesStockTests(unittest.TestCase):
             sum_26 += a26
             sum_28 += a28
             sum_total += atot
-        self.assertEqual((sum_24, sum_26, sum_28, sum_total), (209, 191, 235, 635))
+        self.assertEqual((sum_24, sum_26, sum_28, sum_total), (272, 239, 301, 812))
 
     def test_red_and_partial_colours_normalized(self) -> None:
         bhaijaan = next(a for a in self.data["articles"] if a["name"] == "Bhaijaan")
@@ -78,6 +78,34 @@ class BanglesStockTests(unittest.TestCase):
         self.assertEqual((lav["s24"], lav["s26"], lav["s28"], lav["total"]), (2, 1, 2, 5))
         all_colour_ids = {c["id"] for c in self.data["colours"]}
         self.assertNotIn("unclear-label", all_colour_ids)
+
+    def test_new_articles_and_colours_cataloged(self) -> None:
+        articles_by_name = {a["name"]: a for a in self.data["articles"]}
+        for name, expected in (
+            ("Lotus", (23, 19, 21, 63)),
+            ("Takkar", (25, 16, 31, 72)),
+            ("Rishte", (15, 13, 14, 42)),
+        ):
+            self.assertIn(name, articles_by_name)
+            t = articles_by_name[name]["totals"]
+            self.assertEqual((t["s24"], t["s26"], t["s28"], t["total"]), expected)
+
+        lotus_colours = {r["colour"]: r for r in articles_by_name["Lotus"]["rows"]}
+        self.assertIn("Mor (मोर)", lotus_colours)
+        self.assertIn("Milk Rose (मिल्क रोज)", lotus_colours)
+
+        takkar_colours = {r["colour"]: r for r in articles_by_name["Takkar"]["rows"]}
+        self.assertIn("Grey (ग्रे)", takkar_colours)
+        self.assertIn("Mor Pankhi (मोर पंखी)", takkar_colours)
+        self.assertIn("PL Multi (PL मल्टी)", takkar_colours)
+        self.assertIn("Kabutari (कबूतरी)", takkar_colours)
+        self.assertIn("Olive Green (ऑलीव ग्रीन)", takkar_colours)
+        self.assertIn("T-Multi (T-मल्टी)", takkar_colours)
+
+        for article in self.data["articles"]:
+            for row in article["rows"]:
+                for raw_name in row["rawNames"]:
+                    self.assertIn(raw_name, build_data.COLOUR_CATALOG)
 
     def test_red_aliases_include_lal_and_laal(self) -> None:
         red = next(c for c in self.data["colours"] if c["id"] == "laal-red")

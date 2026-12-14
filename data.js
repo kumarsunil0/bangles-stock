@@ -1,13 +1,13 @@
 // Auto-generated from stock.rtf by build_data.py — do not edit manually.
-window.STOCK_VERSION = "1b39e7d60a";
+window.STOCK_VERSION = "5f0fd0d981";
 window.STOCK_DATA = {
   "totals": {
-    "articles": 13,
-    "colours": 56,
-    "s24": 209,
-    "s26": 191,
-    "s28": 235,
-    "total": 635
+    "articles": 16,
+    "colours": 63,
+    "s24": 272,
+    "s26": 239,
+    "s28": 301,
+    "total": 812
   },
   "colours": [
     {
@@ -208,10 +208,10 @@ window.STOCK_DATA = {
         "हरा"
       ],
       "swatch": "#84CC16",
-      "s24": 0,
-      "s26": 0,
+      "s24": 2,
+      "s26": 1,
       "s28": 2,
-      "total": 2
+      "total": 5
     },
     {
       "id": "firozi",
@@ -274,10 +274,10 @@ window.STOCK_DATA = {
         "orange"
       ],
       "swatch": "#FB7185",
-      "s24": 6,
-      "s26": 4,
-      "s28": 3,
-      "total": 13
+      "s24": 11,
+      "s26": 7,
+      "s28": 8,
+      "total": 26
     },
     {
       "id": "gold",
@@ -295,9 +295,9 @@ window.STOCK_DATA = {
       ],
       "swatch": "#D4AF37",
       "s24": 5,
-      "s26": 6,
-      "s28": 4,
-      "total": 15
+      "s26": 7,
+      "s28": 5,
+      "total": 17
     },
     {
       "id": "golden",
@@ -364,10 +364,10 @@ window.STOCK_DATA = {
         "silver"
       ],
       "swatch": "#9CA3AF",
-      "s24": 2,
-      "s26": 0,
-      "s28": 2,
-      "total": 4
+      "s24": 3,
+      "s26": 2,
+      "s28": 4,
+      "total": 9
     },
     {
       "id": "haldi",
@@ -404,10 +404,36 @@ window.STOCK_DATA = {
       ],
       "relatedAliases": [],
       "swatch": "#16A34A",
-      "s24": 6,
-      "s26": 4,
-      "s28": 8,
-      "total": 18
+      "s24": 7,
+      "s26": 6,
+      "s28": 11,
+      "total": 24
+    },
+    {
+      "id": "kabutari",
+      "display": "Kabutari (कबूतरी)",
+      "primaryAliases": [
+        "kabutari (कबूतरी)",
+        "kabutari",
+        "kabootari",
+        "kabutri",
+        "kabootri",
+        "कबूतरी"
+      ],
+      "relatedAliases": [
+        "pigeon",
+        "dove",
+        "grey",
+        "gray",
+        "slati",
+        "blue grey",
+        "ग्रे"
+      ],
+      "swatch": "#94A3B8",
+      "s24": 1,
+      "s26": 1,
+      "s28": 2,
+      "total": 4
     },
     {
       "id": "kaiya",
@@ -431,10 +457,10 @@ window.STOCK_DATA = {
         "हरा"
       ],
       "swatch": "#166534",
-      "s24": 9,
-      "s26": 8,
-      "s28": 9,
-      "total": 26
+      "s24": 12,
+      "s26": 9,
+      "s28": 11,
+      "total": 32
     },
     {
       "id": "l-grey",
@@ -484,6 +510,37 @@ window.STOCK_DATA = {
       "total": 2
     },
     {
+      "id": "l-purple-purple",
+      "display": "L-Purple / Purple (L-पर्पल / पर्पल)",
+      "primaryAliases": [
+        "l-purple / purple (l-पर्पल / पर्पल)",
+        "l-purple",
+        "l purple",
+        "lpurple",
+        "light purple",
+        "purple",
+        "parpal",
+        "purpal",
+        "L-पर्पल",
+        "पर्पल",
+        "परपल"
+      ],
+      "relatedAliases": [
+        "jamuni",
+        "jaamuni",
+        "baingani",
+        "lavender",
+        "violet",
+        "जामुनी",
+        "बैंगनी"
+      ],
+      "swatch": "#A855F7",
+      "s24": 2,
+      "s26": 2,
+      "s28": 2,
+      "total": 6
+    },
+    {
       "id": "l-surf",
       "display": "L-Surf (L-सर्फ)",
       "primaryAliases": [
@@ -508,6 +565,33 @@ window.STOCK_DATA = {
       "total": 14
     },
     {
+      "id": "l-surf-surf",
+      "display": "L-Surf / Surf (L-सर्फ / सर्फ)",
+      "primaryAliases": [
+        "l-surf / surf (l-सर्फ / सर्फ)",
+        "l-surf",
+        "l surf",
+        "lsurf",
+        "light surf",
+        "surf",
+        "sarf",
+        "L-सर्फ",
+        "सर्फ"
+      ],
+      "relatedAliases": [
+        "sky blue",
+        "light blue",
+        "blue",
+        "neela",
+        "ब्लू"
+      ],
+      "swatch": "#38BDF8",
+      "s24": 2,
+      "s26": 1,
+      "s28": 2,
+      "total": 5
+    },
+    {
       "id": "laal-red",
       "display": "Laal / Red (लाल)",
       "primaryAliases": [
@@ -520,10 +604,10 @@ window.STOCK_DATA = {
       ],
       "relatedAliases": [],
       "swatch": "#DC2626",
-      "s24": 7,
-      "s26": 10,
-      "s28": 5,
-      "total": 22
+      "s24": 11,
+      "s26": 12,
+      "s28": 7,
+      "total": 30
     },
     {
       "id": "lavender",
@@ -542,10 +626,10 @@ window.STOCK_DATA = {
         "पर्पल"
       ],
       "swatch": "#C4B5FD",
-      "s24": 2,
-      "s26": 1,
-      "s28": 2,
-      "total": 5
+      "s24": 3,
+      "s26": 2,
+      "s28": 3,
+      "total": 8
     },
     {
       "id": "lph",
@@ -558,8 +642,8 @@ window.STOCK_DATA = {
       "swatch": "#CBD5E1",
       "s24": 3,
       "s26": 2,
-      "s28": 4,
-      "total": 9
+      "s28": 6,
+      "total": 11
     },
     {
       "id": "mango",
@@ -625,10 +709,10 @@ window.STOCK_DATA = {
         "wine"
       ],
       "swatch": "#7F1D1D",
-      "s24": 15,
-      "s26": 13,
-      "s28": 14,
-      "total": 42
+      "s24": 17,
+      "s26": 15,
+      "s28": 17,
+      "total": 49
     },
     {
       "id": "mehndi",
@@ -650,10 +734,36 @@ window.STOCK_DATA = {
         "hara"
       ],
       "swatch": "#65A30D",
-      "s24": 6,
-      "s26": 5,
-      "s28": 9,
-      "total": 20
+      "s24": 8,
+      "s26": 7,
+      "s28": 11,
+      "total": 26
+    },
+    {
+      "id": "milk-rose",
+      "display": "Milk Rose (मिल्क रोज)",
+      "primaryAliases": [
+        "milk rose (मिल्क रोज)",
+        "milk rose",
+        "milkrose",
+        "मिल्क रोज",
+        "मिल्क रोज़"
+      ],
+      "relatedAliases": [
+        "rose",
+        "pink",
+        "baby pink",
+        "light pink",
+        "gulabi",
+        "गुलाबी",
+        "पिंक",
+        "रोज"
+      ],
+      "swatch": "#FBCFE8",
+      "s24": 2,
+      "s26": 2,
+      "s28": 2,
+      "total": 6
     },
     {
       "id": "mor",
@@ -672,10 +782,10 @@ window.STOCK_DATA = {
         "green"
       ],
       "swatch": "#0F766E",
-      "s24": 5,
-      "s26": 5,
-      "s28": 4,
-      "total": 14
+      "s24": 9,
+      "s26": 10,
+      "s28": 9,
+      "total": 28
     },
     {
       "id": "mor-pankhi",
@@ -696,10 +806,10 @@ window.STOCK_DATA = {
         "मोर"
       ],
       "swatch": "#0D9488",
-      "s24": 2,
-      "s26": 3,
+      "s24": 3,
+      "s26": 4,
       "s28": 2,
-      "total": 7
+      "total": 9
     },
     {
       "id": "multi",
@@ -791,6 +901,32 @@ window.STOCK_DATA = {
       "total": 1
     },
     {
+      "id": "olive-green",
+      "display": "Olive Green (ऑलीव ग्रीन)",
+      "primaryAliases": [
+        "olive green (ऑलीव ग्रीन)",
+        "olive green",
+        "olive",
+        "olivegreen",
+        "ऑलीव ग्रीन",
+        "ऑलिव ग्रीन",
+        "ओलिव ग्रीन"
+      ],
+      "relatedAliases": [
+        "green",
+        "hara",
+        "mehndi",
+        "dark green",
+        "हरा",
+        "ग्रीन"
+      ],
+      "swatch": "#6B8E23",
+      "s24": 1,
+      "s26": 0,
+      "s28": 1,
+      "total": 2
+    },
+    {
       "id": "orange",
       "display": "Orange (ऑरेन्ज)",
       "primaryAliases": [
@@ -835,8 +971,36 @@ window.STOCK_DATA = {
       "swatch": "#FDBA74",
       "s24": 4,
       "s26": 0,
-      "s28": 6,
-      "total": 10
+      "s28": 8,
+      "total": 12
+    },
+    {
+      "id": "peach-l",
+      "display": "Peach-L (पिच-L)",
+      "primaryAliases": [
+        "peach-l (पिच-l)",
+        "peach-l",
+        "peach l",
+        "peachl",
+        "light peach",
+        "पिच-L",
+        "पीच-L"
+      ],
+      "relatedAliases": [
+        "peach",
+        "peech",
+        "pich",
+        "light orange",
+        "gajari",
+        "pink",
+        "पीच",
+        "पिच"
+      ],
+      "swatch": "#FED7AA",
+      "s24": 1,
+      "s26": 3,
+      "s28": 1,
+      "total": 5
     },
     {
       "id": "peacock",
@@ -877,10 +1041,10 @@ window.STOCK_DATA = {
         "हल्दी"
       ],
       "swatch": "#EAB308",
-      "s24": 5,
+      "s24": 8,
       "s26": 2,
-      "s28": 5,
-      "total": 12
+      "s28": 7,
+      "total": 17
     },
     {
       "id": "pepsi",
@@ -916,10 +1080,10 @@ window.STOCK_DATA = {
       ],
       "relatedAliases": [],
       "swatch": "#EC4899",
-      "s24": 4,
+      "s24": 5,
       "s26": 4,
-      "s28": 7,
-      "total": 15
+      "s28": 8,
+      "total": 17
     },
     {
       "id": "pista",
@@ -938,10 +1102,10 @@ window.STOCK_DATA = {
         "हरा"
       ],
       "swatch": "#A3E635",
-      "s24": 4,
-      "s26": 5,
+      "s24": 6,
+      "s26": 6,
       "s28": 7,
-      "total": 16
+      "total": 19
     },
     {
       "id": "pl-multi",
@@ -951,7 +1115,8 @@ window.STOCK_DATA = {
         "pl multi",
         "pl-multi",
         "plmulti",
-        "PL मल्टी"
+        "PL मल्टी",
+        "PL-मल्टी"
       ],
       "relatedAliases": [
         "multi",
@@ -960,10 +1125,10 @@ window.STOCK_DATA = {
         "मल्टी"
       ],
       "swatch": "linear-gradient(135deg, #A855F7, #EC4899, #F59E0B, #10B981)",
-      "s24": 1,
+      "s24": 4,
       "s26": 1,
-      "s28": 2,
-      "total": 4
+      "s28": 4,
+      "total": 9
     },
     {
       "id": "purple",
@@ -985,10 +1150,10 @@ window.STOCK_DATA = {
         "violet"
       ],
       "swatch": "#9333EA",
-      "s24": 5,
-      "s26": 4,
-      "s28": 4,
-      "total": 13
+      "s24": 7,
+      "s26": 6,
+      "s28": 6,
+      "total": 19
     },
     {
       "id": "pyaji",
@@ -1009,10 +1174,10 @@ window.STOCK_DATA = {
         "pink"
       ],
       "swatch": "#D946EF",
-      "s24": 10,
-      "s26": 16,
-      "s28": 11,
-      "total": 37
+      "s24": 16,
+      "s26": 21,
+      "s28": 15,
+      "total": 52
     },
     {
       "id": "radium",
@@ -1029,10 +1194,10 @@ window.STOCK_DATA = {
         "fluorescent"
       ],
       "swatch": "#4ADE80",
-      "s24": 12,
-      "s26": 9,
-      "s28": 12,
-      "total": 33
+      "s24": 13,
+      "s26": 12,
+      "s28": 14,
+      "total": 39
     },
     {
       "id": "rani",
@@ -1119,10 +1284,10 @@ window.STOCK_DATA = {
         "grey"
       ],
       "swatch": "#64748B",
-      "s24": 5,
-      "s26": 6,
-      "s28": 5,
-      "total": 16
+      "s24": 8,
+      "s26": 8,
+      "s28": 9,
+      "total": 25
     },
     {
       "id": "strawberry",
@@ -1143,10 +1308,10 @@ window.STOCK_DATA = {
         "lal"
       ],
       "swatch": "#E11D48",
-      "s24": 10,
-      "s26": 9,
-      "s28": 6,
-      "total": 25
+      "s24": 11,
+      "s26": 10,
+      "s28": 8,
+      "total": 29
     },
     {
       "id": "surf",
@@ -1165,10 +1330,33 @@ window.STOCK_DATA = {
         "ब्लू"
       ],
       "swatch": "#0EA5E9",
-      "s24": 4,
+      "s24": 6,
       "s26": 6,
-      "s28": 6,
-      "total": 16
+      "s28": 7,
+      "total": 19
+    },
+    {
+      "id": "t-multi",
+      "display": "T-Multi (T-मल्टी)",
+      "primaryAliases": [
+        "t-multi (t-मल्टी)",
+        "t-multi",
+        "t multi",
+        "tmulti",
+        "T-मल्टी",
+        "T मल्टी"
+      ],
+      "relatedAliases": [
+        "multi",
+        "multicolor",
+        "multicolour",
+        "मल्टी"
+      ],
+      "swatch": "linear-gradient(135deg, #14B8A6, #F59E0B, #EC4899, #6366F1)",
+      "s24": 0,
+      "s26": 2,
+      "s28": 1,
+      "total": 3
     },
     {
       "id": "tamatari",
@@ -1190,10 +1378,10 @@ window.STOCK_DATA = {
         "लाल"
       ],
       "swatch": "#EF4444",
-      "s24": 8,
+      "s24": 11,
       "s26": 5,
-      "s28": 6,
-      "total": 19
+      "s28": 9,
+      "total": 25
     },
     {
       "id": "totai",
@@ -1214,10 +1402,10 @@ window.STOCK_DATA = {
         "हरा"
       ],
       "swatch": "#22C55E",
-      "s24": 1,
+      "s24": 2,
       "s26": 0,
-      "s28": 2,
-      "total": 3
+      "s28": 4,
+      "total": 6
     },
     {
       "id": "turkis",
@@ -3090,6 +3278,537 @@ window.STOCK_DATA = {
           "s26": 2,
           "s28": 2,
           "total": 5
+        }
+      ]
+    },
+    {
+      "id": "lotus",
+      "name": "Lotus",
+      "totals": {
+        "s24": 23,
+        "s26": 19,
+        "s28": 21,
+        "total": 63
+      },
+      "rows": [
+        {
+          "colourId": "gajari",
+          "colour": "Gajari (गाजरी)",
+          "rawNames": [
+            "Gajari (गाजरी)"
+          ],
+          "s24": 2,
+          "s26": 1,
+          "s28": 2,
+          "total": 5
+        },
+        {
+          "colourId": "kaiya",
+          "colour": "Kaiya (काईया)",
+          "rawNames": [
+            "Kaiya (काईया)"
+          ],
+          "s24": 2,
+          "s26": 1,
+          "s28": 2,
+          "total": 5
+        },
+        {
+          "colourId": "l-purple-purple",
+          "colour": "L-Purple / Purple (L-पर्पल / पर्पल)",
+          "rawNames": [
+            "L-Purple / Purple (L-पर्पल / पर्पल)"
+          ],
+          "s24": 2,
+          "s26": 2,
+          "s28": 2,
+          "total": 6
+        },
+        {
+          "colourId": "l-surf-surf",
+          "colour": "L-Surf / Surf (L-सर्फ / सर्फ)",
+          "rawNames": [
+            "L-Surf / Surf (L-सर्फ / सर्फ)"
+          ],
+          "s24": 2,
+          "s26": 1,
+          "s28": 2,
+          "total": 5
+        },
+        {
+          "colourId": "laal-red",
+          "colour": "Laal / Red (लाल)",
+          "rawNames": [
+            "Laal / Red (लाल)"
+          ],
+          "s24": 2,
+          "s26": 2,
+          "s28": 2,
+          "total": 6
+        },
+        {
+          "colourId": "maroon",
+          "colour": "Maroon (मेहरून)",
+          "rawNames": [
+            "Maroon (मेहरून)"
+          ],
+          "s24": 2,
+          "s26": 1,
+          "s28": 2,
+          "total": 5
+        },
+        {
+          "colourId": "mehndi",
+          "colour": "Mehndi (मेहंदी)",
+          "rawNames": [
+            "Mehndi (मेहंदी)"
+          ],
+          "s24": 2,
+          "s26": 2,
+          "s28": 2,
+          "total": 6
+        },
+        {
+          "colourId": "milk-rose",
+          "colour": "Milk Rose (मिल्क रोज)",
+          "rawNames": [
+            "Milk Rose (मिल्क रोज)"
+          ],
+          "s24": 2,
+          "s26": 2,
+          "s28": 2,
+          "total": 6
+        },
+        {
+          "colourId": "mor",
+          "colour": "Mor (मोर)",
+          "rawNames": [
+            "Mor (मोर कलर)"
+          ],
+          "s24": 2,
+          "s26": 2,
+          "s28": 2,
+          "total": 6
+        },
+        {
+          "colourId": "peach-l",
+          "colour": "Peach-L (पिच-L)",
+          "rawNames": [
+            "Peach-L (पिच-L)"
+          ],
+          "s24": 1,
+          "s26": 3,
+          "s28": 1,
+          "total": 5
+        },
+        {
+          "colourId": "pista",
+          "colour": "Pista (पिस्ता)",
+          "rawNames": [
+            "Pista (पिस्ता)"
+          ],
+          "s24": 2,
+          "s26": 1,
+          "s28": 0,
+          "total": 3
+        },
+        {
+          "colourId": "pyaji",
+          "colour": "Pyaji (प्याजी)",
+          "rawNames": [
+            "Pyaji (प्याजी)"
+          ],
+          "s24": 2,
+          "s26": 1,
+          "s28": 2,
+          "total": 5
+        }
+      ]
+    },
+    {
+      "id": "takkar",
+      "name": "Takkar",
+      "totals": {
+        "s24": 25,
+        "s26": 16,
+        "s28": 31,
+        "total": 72
+      },
+      "rows": [
+        {
+          "colourId": "dhani",
+          "colour": "Dhani (धानी)",
+          "rawNames": [
+            "Dhani (धानी)"
+          ],
+          "s24": 2,
+          "s26": 1,
+          "s28": 0,
+          "total": 3
+        },
+        {
+          "colourId": "gajari",
+          "colour": "Gajari (गाजरी)",
+          "rawNames": [
+            "Gajari (गाजरी)"
+          ],
+          "s24": 1,
+          "s26": 0,
+          "s28": 1,
+          "total": 2
+        },
+        {
+          "colourId": "gold",
+          "colour": "Gold (गोल्ड)",
+          "rawNames": [
+            "Gold (गोल्ड)"
+          ],
+          "s24": 0,
+          "s26": 1,
+          "s28": 1,
+          "total": 2
+        },
+        {
+          "colourId": "grey",
+          "colour": "Grey (ग्रे)",
+          "rawNames": [
+            "Grey (ग्रे कलर)"
+          ],
+          "s24": 1,
+          "s26": 2,
+          "s28": 2,
+          "total": 5
+        },
+        {
+          "colourId": "hara-green",
+          "colour": "Hara / Green (हरा)",
+          "rawNames": [
+            "Hara / Green (हरा)"
+          ],
+          "s24": 1,
+          "s26": 0,
+          "s28": 1,
+          "total": 2
+        },
+        {
+          "colourId": "kabutari",
+          "colour": "Kabutari (कबूतरी)",
+          "rawNames": [
+            "Kabutari (कबूतरी)"
+          ],
+          "s24": 1,
+          "s26": 1,
+          "s28": 2,
+          "total": 4
+        },
+        {
+          "colourId": "kaiya",
+          "colour": "Kaiya (काईया)",
+          "rawNames": [
+            "Kaiya (काईया)"
+          ],
+          "s24": 1,
+          "s26": 0,
+          "s28": 0,
+          "total": 1
+        },
+        {
+          "colourId": "lavender",
+          "colour": "Lavender (लवेन्डर)",
+          "rawNames": [
+            "Lavender (लवेन्डर)"
+          ],
+          "s24": 1,
+          "s26": 1,
+          "s28": 1,
+          "total": 3
+        },
+        {
+          "colourId": "lph",
+          "colour": "LPH",
+          "rawNames": [
+            "LPH"
+          ],
+          "s24": 0,
+          "s26": 0,
+          "s28": 2,
+          "total": 2
+        },
+        {
+          "colourId": "maroon",
+          "colour": "Maroon (मेहरून)",
+          "rawNames": [
+            "Maroon (मेहरून)"
+          ],
+          "s24": 0,
+          "s26": 1,
+          "s28": 1,
+          "total": 2
+        },
+        {
+          "colourId": "mor",
+          "colour": "Mor (मोर)",
+          "rawNames": [
+            "Mor (मोर)"
+          ],
+          "s24": 0,
+          "s26": 1,
+          "s28": 1,
+          "total": 2
+        },
+        {
+          "colourId": "mor-pankhi",
+          "colour": "Mor Pankhi (मोर पंखी)",
+          "rawNames": [
+            "Mor Pankhi (मोरपंखी)"
+          ],
+          "s24": 1,
+          "s26": 1,
+          "s28": 0,
+          "total": 2
+        },
+        {
+          "colourId": "olive-green",
+          "colour": "Olive Green (ऑलीव ग्रीन)",
+          "rawNames": [
+            "Olive Green (ऑलीव ग्रीन)"
+          ],
+          "s24": 1,
+          "s26": 0,
+          "s28": 1,
+          "total": 2
+        },
+        {
+          "colourId": "pl-multi",
+          "colour": "PL Multi (PL मल्टी)",
+          "rawNames": [
+            "PL-Multi (PL-मल्टी)"
+          ],
+          "s24": 3,
+          "s26": 0,
+          "s28": 2,
+          "total": 5
+        },
+        {
+          "colourId": "peach",
+          "colour": "Peach (पीच)",
+          "rawNames": [
+            "Peach (पीच)"
+          ],
+          "s24": 0,
+          "s26": 0,
+          "s28": 2,
+          "total": 2
+        },
+        {
+          "colourId": "peela-yellow",
+          "colour": "Peela / Yellow (पीला)",
+          "rawNames": [
+            "Peela / Yellow (पीला)"
+          ],
+          "s24": 1,
+          "s26": 0,
+          "s28": 2,
+          "total": 3
+        },
+        {
+          "colourId": "pink",
+          "colour": "Pink (पिंक)",
+          "rawNames": [
+            "Pink (पिंक)"
+          ],
+          "s24": 1,
+          "s26": 0,
+          "s28": 1,
+          "total": 2
+        },
+        {
+          "colourId": "pyaji",
+          "colour": "Pyaji (प्याजी)",
+          "rawNames": [
+            "Pyaji (प्याजी)"
+          ],
+          "s24": 2,
+          "s26": 2,
+          "s28": 0,
+          "total": 4
+        },
+        {
+          "colourId": "radium",
+          "colour": "Radium (रेडियम)",
+          "rawNames": [
+            "Radium (रेडियम)"
+          ],
+          "s24": 1,
+          "s26": 3,
+          "s28": 2,
+          "total": 6
+        },
+        {
+          "colourId": "santro",
+          "colour": "Santro (सेन्ट्रो)",
+          "rawNames": [
+            "Santro (सैन्ट्रो)"
+          ],
+          "s24": 1,
+          "s26": 0,
+          "s28": 2,
+          "total": 3
+        },
+        {
+          "colourId": "surf",
+          "colour": "Surf (सर्फ)",
+          "rawNames": [
+            "Surf (सर्फ)"
+          ],
+          "s24": 2,
+          "s26": 0,
+          "s28": 1,
+          "total": 3
+        },
+        {
+          "colourId": "t-multi",
+          "colour": "T-Multi (T-मल्टी)",
+          "rawNames": [
+            "T-Multi (T-मल्टी)"
+          ],
+          "s24": 0,
+          "s26": 2,
+          "s28": 1,
+          "total": 3
+        },
+        {
+          "colourId": "tamatari",
+          "colour": "Tamatari (टमाटरी)",
+          "rawNames": [
+            "Tamatari (टमाटरी)"
+          ],
+          "s24": 3,
+          "s26": 0,
+          "s28": 3,
+          "total": 6
+        },
+        {
+          "colourId": "totai",
+          "colour": "Totai (तोतई)",
+          "rawNames": [
+            "Totai (तोतई)"
+          ],
+          "s24": 1,
+          "s26": 0,
+          "s28": 2,
+          "total": 3
+        }
+      ]
+    },
+    {
+      "id": "rishte",
+      "name": "Rishte",
+      "totals": {
+        "s24": 15,
+        "s26": 13,
+        "s28": 14,
+        "total": 42
+      },
+      "rows": [
+        {
+          "colourId": "gajari",
+          "colour": "Gajari (गाजरी)",
+          "rawNames": [
+            "Gajari (गाजरी)"
+          ],
+          "s24": 2,
+          "s26": 2,
+          "s28": 2,
+          "total": 6
+        },
+        {
+          "colourId": "hara-green",
+          "colour": "Hara / Green (हरा)",
+          "rawNames": [
+            "Hara / Green (हरा)"
+          ],
+          "s24": 0,
+          "s26": 2,
+          "s28": 2,
+          "total": 4
+        },
+        {
+          "colourId": "laal-red",
+          "colour": "Laal / Red (लाल)",
+          "rawNames": [
+            "Laal / Red (लाल)"
+          ],
+          "s24": 2,
+          "s26": 0,
+          "s28": 0,
+          "total": 2
+        },
+        {
+          "colourId": "mor",
+          "colour": "Mor (मोर)",
+          "rawNames": [
+            "Mor (मोर)"
+          ],
+          "s24": 2,
+          "s26": 2,
+          "s28": 2,
+          "total": 6
+        },
+        {
+          "colourId": "peela-yellow",
+          "colour": "Peela / Yellow (पीला)",
+          "rawNames": [
+            "Peela / Yellow (पीला)"
+          ],
+          "s24": 2,
+          "s26": 0,
+          "s28": 0,
+          "total": 2
+        },
+        {
+          "colourId": "purple",
+          "colour": "Purple (पर्पल)",
+          "rawNames": [
+            "Purple (परपल)"
+          ],
+          "s24": 2,
+          "s26": 2,
+          "s28": 2,
+          "total": 6
+        },
+        {
+          "colourId": "pyaji",
+          "colour": "Pyaji (प्याजी)",
+          "rawNames": [
+            "Pyaji (प्याजी)"
+          ],
+          "s24": 2,
+          "s26": 2,
+          "s28": 2,
+          "total": 6
+        },
+        {
+          "colourId": "santro",
+          "colour": "Santro (सेन्ट्रो)",
+          "rawNames": [
+            "Santro (सेन्ट्रो)"
+          ],
+          "s24": 2,
+          "s26": 2,
+          "s28": 2,
+          "total": 6
+        },
+        {
+          "colourId": "strawberry",
+          "colour": "Strawberry (स्ट्राबेरी)",
+          "rawNames": [
+            "Strawberry (स्ट्रोबेरी)"
+          ],
+          "s24": 1,
+          "s26": 1,
+          "s28": 2,
+          "total": 4
         }
       ]
     }

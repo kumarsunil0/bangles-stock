@@ -166,6 +166,13 @@ COLOUR_CATALOG: dict[str, tuple[str, str, list[str], list[str], str]] = {
         ["ash", "silver"],
         "#9CA3AF",
     ),
+    "Grey (ग्रे कलर)": (
+        "grey",
+        "Grey (ग्रे)",
+        ["grey", "gray", "gre", "slati", "saleti", "ग्रे", "स्लेटी"],
+        ["ash", "silver"],
+        "#9CA3AF",
+    ),
     "Haldi (हल्दी)": (
         "haldi",
         "Haldi (हल्दी)",
@@ -179,6 +186,13 @@ COLOUR_CATALOG: dict[str, tuple[str, str, list[str], list[str], str]] = {
         ["hara", "haraa", "green", "हरा", "ग्रीन"],
         [],
         "#16A34A",
+    ),
+    "Kabutari (कबूतरी)": (
+        "kabutari",
+        "Kabutari (कबूतरी)",
+        ["kabutari", "kabootari", "kabutri", "kabootri", "कबूतरी"],
+        ["pigeon", "dove", "grey", "gray", "slati", "blue grey", "ग्रे"],
+        "#94A3B8",
     ),
     "Kaiya (काईया)": (
         "kaiya",
@@ -201,12 +215,26 @@ COLOUR_CATALOG: dict[str, tuple[str, str, list[str], list[str], str]] = {
         ["multi", "multicolor", "multicolour", "मल्टी"],
         "linear-gradient(135deg, #F9A8D4, #FDE047, #86EFAC, #93C5FD)",
     ),
+    "L-Purple / Purple (L-पर्पल / पर्पल)": (
+        "l-purple-purple",
+        "L-Purple / Purple (L-पर्पल / पर्पल)",
+        ["l-purple", "l purple", "lpurple", "light purple", "purple", "parpal", "purpal", "L-पर्पल", "पर्पल", "परपल"],
+        ["jamuni", "jaamuni", "baingani", "lavender", "violet", "जामुनी", "बैंगनी"],
+        "#A855F7",
+    ),
     "L-Surf (L-सर्फ)": (
         "l-surf",
         "L-Surf (L-सर्फ)",
         ["l-surf", "l surf", "lsurf", "light surf", "L-सर्फ"],
         ["surf", "light blue", "sky blue", "blue", "सर्फ"],
         "#7DD3FC",
+    ),
+    "L-Surf / Surf (L-सर्फ / सर्फ)": (
+        "l-surf-surf",
+        "L-Surf / Surf (L-सर्फ / सर्फ)",
+        ["l-surf", "l surf", "lsurf", "light surf", "surf", "sarf", "L-सर्फ", "सर्फ"],
+        ["sky blue", "light blue", "blue", "neela", "ब्लू"],
+        "#38BDF8",
     ),
     "LPH": (
         "lph",
@@ -285,6 +313,13 @@ COLOUR_CATALOG: dict[str, tuple[str, str, list[str], list[str], str]] = {
         ["henna", "olive green", "green", "hara"],
         "#65A30D",
     ),
+    "Milk Rose (मिल्क रोज)": (
+        "milk-rose",
+        "Milk Rose (मिल्क रोज)",
+        ["milk rose", "milkrose", "मिल्क रोज", "मिल्क रोज़"],
+        ["rose", "pink", "baby pink", "light pink", "gulabi", "गुलाबी", "पिंक", "रोज"],
+        "#FBCFE8",
+    ),
     "Mor (मोर)": (
         "mor",
         "Mor (मोर)",
@@ -292,7 +327,21 @@ COLOUR_CATALOG: dict[str, tuple[str, str, list[str], list[str], str]] = {
         ["peacock", "mor pankhi", "teal", "blue", "green"],
         "#0F766E",
     ),
+    "Mor (मोर कलर)": (
+        "mor",
+        "Mor (मोर)",
+        ["mor", "morr", "मोर"],
+        ["peacock", "mor pankhi", "teal", "blue", "green"],
+        "#0F766E",
+    ),
     "Mor Pankhi (मोर पंखी)": (
+        "mor-pankhi",
+        "Mor Pankhi (मोर पंखी)",
+        ["mor pankhi", "morpankhi", "मोर पंखी", "मोरपंखी"],
+        ["mor", "peacock", "peacock blue", "peacock green", "teal", "मोर"],
+        "#0D9488",
+    ),
+    "Mor Pankhi (मोरपंखी)": (
         "mor-pankhi",
         "Mor Pankhi (मोर पंखी)",
         ["mor pankhi", "morpankhi", "मोर पंखी", "मोरपंखी"],
@@ -327,6 +376,13 @@ COLOUR_CATALOG: dict[str, tuple[str, str, list[str], list[str], str]] = {
         ["multi", "multicolor", "multicolour", "मल्टी"],
         "linear-gradient(135deg, #EC4899, #F97316, #22C55E, #06B6D4)",
     ),
+    "Olive Green (ऑलीव ग्रीन)": (
+        "olive-green",
+        "Olive Green (ऑलीव ग्रीन)",
+        ["olive green", "olive", "olivegreen", "ऑलीव ग्रीन", "ऑलिव ग्रीन", "ओलिव ग्रीन"],
+        ["green", "hara", "mehndi", "dark green", "हरा", "ग्रीन"],
+        "#6B8E23",
+    ),
     "Orange (ऑरेन्ज)": (
         "orange",
         "Orange (ऑरेन्ज)",
@@ -337,7 +393,14 @@ COLOUR_CATALOG: dict[str, tuple[str, str, list[str], list[str], str]] = {
     "PL Multi (PL मल्टी)": (
         "pl-multi",
         "PL Multi (PL मल्टी)",
-        ["pl multi", "pl-multi", "plmulti", "PL मल्टी"],
+        ["pl multi", "pl-multi", "plmulti", "PL मल्टी", "PL-मल्टी"],
+        ["multi", "multicolor", "multicolour", "मल्टी"],
+        "linear-gradient(135deg, #A855F7, #EC4899, #F59E0B, #10B981)",
+    ),
+    "PL-Multi (PL-मल्टी)": (
+        "pl-multi",
+        "PL Multi (PL मल्टी)",
+        ["pl multi", "pl-multi", "plmulti", "PL मल्टी", "PL-मल्टी"],
         ["multi", "multicolor", "multicolour", "मल्टी"],
         "linear-gradient(135deg, #A855F7, #EC4899, #F59E0B, #10B981)",
     ),
@@ -354,6 +417,13 @@ COLOUR_CATALOG: dict[str, tuple[str, str, list[str], list[str], str]] = {
         ["peach", "peech", "pich", "पीच", "पिच"],
         ["light orange", "gajari", "pink"],
         "#FDBA74",
+    ),
+    "Peach-L (पिच-L)": (
+        "peach-l",
+        "Peach-L (पिच-L)",
+        ["peach-l", "peach l", "peachl", "light peach", "पिच-L", "पीच-L"],
+        ["peach", "peech", "pich", "light orange", "gajari", "pink", "पीच", "पिच"],
+        "#FED7AA",
     ),
     "Peacock (पीकोक)": (
         "peacock",
@@ -494,6 +564,13 @@ COLOUR_CATALOG: dict[str, tuple[str, str, list[str], list[str], str]] = {
         ["surf", "sarf", "सर्फ"],
         ["surf blue", "sky blue", "blue", "neela", "ब्लू"],
         "#0EA5E9",
+    ),
+    "T-Multi (T-मल्टी)": (
+        "t-multi",
+        "T-Multi (T-मल्टी)",
+        ["t-multi", "t multi", "tmulti", "T-मल्टी", "T मल्टी"],
+        ["multi", "multicolor", "multicolour", "मल्टी"],
+        "linear-gradient(135deg, #14B8A6, #F59E0B, #EC4899, #6366F1)",
     ),
     "Tamatari (टमाटरी)": (
         "tamatari",
